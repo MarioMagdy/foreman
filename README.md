@@ -8,6 +8,11 @@ writes the product code, and nothing reaches your base branch without your word.
 
 Written for Claude Code; it also runs under codex, opencode and Gemini CLIs with the fallbacks below.
 
+[![A 56-second walkthrough: install, foreman init, the setup questions, a step the reviewer sends back, the test plan](docs/demo-poster.png)](docs/demo.mp4)
+
+*56-second walkthrough (an illustration, with sound and captions): install, `foreman init`, its setup questions, a
+step the reviewer sends back, and the test plan you get at the milestone.*
+
 ## See it first
 
 ```
